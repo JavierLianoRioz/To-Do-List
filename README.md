@@ -1,46 +1,29 @@
-# Astro Starter Kit: Basics
+# 📝 To-Do List App
 
-```sh
-pnpm create astro@latest -- --template basics
-```
+Una aplicación de lista de tareas moderna y completamente funcional construida con Astro, React y Tailwind CSS.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## ✨ Características
 
-## 🚀 Project Structure
+- **Añadir y eliminar tareas**: Interfaz simple e intuitiva para gestionar tus tareas.
+- **Persistencia de datos**: Las tareas se guardan en el `localStorage` del navegador, por lo que no se pierden al recargar la página.
+- **Animaciones fluidas**: Animaciones suaves y satisfactorias para añadir, eliminar y reorganizar tareas, gracias a `framer-motion`.
+- **Diseño responsive**: Maquetado limpio y moderno que se adapta a cualquier tamaño de pantalla.
+- **Componentes modulares**: El código está estructurado en componentes de React reutilizables para una fácil mantenibilidad.
 
-Inside of your Astro project, you'll see the following folders and files:
+## 🚀 Tecnologías utilizadas
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+- **[Astro](https://astro.build/)**: El framework web para construir sitios rápidos y centrados en el contenido.
+- **[React](https://react.dev/)**: Para construir los componentes interactivos de la interfaz de usuario.
+- **[Tailwind CSS](https://tailwindcss.com/)**: Para un diseño rápido y personalizable.
+- **[Framer Motion](https://www.framer.com/motion/)**: Para animaciones complejas y fluidas.
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## 🧞 Comandos
 
-## 🧞 Commands
+Todos los comandos se ejecutan desde la raíz del proyecto, en una terminal:
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+| Comando          | Acción                                     |
+| :--------------- | :----------------------------------------- |
+| `pnpm install`   | Instala las dependencias.                  |
+| `pnpm dev`       | Inicia el servidor de desarrollo local.    |
+| `pnpm build`     | Compila el sitio para producción.          |
+| `pnpm preview`   | Previsualiza la compilación de producción. |
